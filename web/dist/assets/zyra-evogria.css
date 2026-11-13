@@ -1,0 +1,34 @@
+@font-face {
+    font-family: 'Evogria';
+    src: url('../fonts/Evogria.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Evogria';
+    src: url('../fonts/Evogria_italic.otf') format('opentype');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+:root {
+    --font-primary: 'Evogria', sans-serif;
+}
+
+*,
+*:not(i):not(.pi):not([class*="pi-"]):not(.leaflet-control-zoom-in):not(.leaflet-control-zoom-out) {
+    font-family: var(--font-primary) !important;
+    font-weight: bold !important;
+    font-style: italic !important;
+}
+
+.pi,
+[class^="pi-"],
+[class*=" pi-"] {
+    font-family: 'primeicons' !important;
+    font-style: normal !important;
+    font-weight: normal !important;
+}
